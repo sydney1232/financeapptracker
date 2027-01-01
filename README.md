@@ -38,12 +38,7 @@ lib/
     ├── transactions/                 # Domain models, Repository contract, Drift impl, Controller, Dashboard & Ledger UI
     ├── analytics/                    # Pure AnalyticsSummary engine & interactive fl_chart widgets
     └── export/                       # CsvExportService, PdfExportService, ExportCoordinator & Reports screen
-```
 
-## Architecture & Documentation
-
-- **Architectural Design**: Detailed layer architecture, Drift SQLite schema, reactive data flow, analytics engine, and export pipeline are documented in [docs/architecture/ledgerflow-architecture.txt](docs/architecture/ledgerflow-architecture.txt).
-- **Automated Tests (`test/`)**: Covers integer-cent currency formatting (`test/core/currency_formatter_test.dart`), in-memory Drift repository CRUD (`test/core/database/drift_repository_test.dart`), RFC-4180 CSV & multi-page PDF exports (`test/features/export/export_services_test.dart`), and end-to-end widget navigation (`test/widget_test.dart`).
 
 ## Development Commands
 
