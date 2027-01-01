@@ -1,4 +1,9 @@
 # LedgerFlow — Personal Finance & Expense Tracker
+<img width="441" height="1010" alt="image" src="https://github.com/user-attachments/assets/957de38c-3456-4582-b616-f74f65cdb634" />
+<img width="441" height="1010" alt="image" src="https://github.com/user-attachments/assets/150b2f0e-7dd3-4b1e-a913-525a354b5060" />
+<img width="441" height="1010" alt="image" src="https://github.com/user-attachments/assets/22c7a661-a1ea-474a-b9bb-138f80f6938d" />
+
+
 
 A clean-architecture Flutter portfolio application for tracking expenses and income, visualizing spending patterns with interactive charts, and exporting structured financial reports to PDF and CSV.
 
