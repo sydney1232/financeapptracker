@@ -1,6 +1,6 @@
 # LedgerFlow — Personal Finance & Expense Tracker
 <img width="220" height="505" alt="image" src="https://github.com/user-attachments/assets/957de38c-3456-4582-b616-f74f65cdb634" />
-<img width="220" height="505" alt="image" src="https://github.com/user-attachments/assets/150b2f0e-7dd3-4b1e-a913-525a354b5060" />
+<img width="220" height="505" alt="image" src="https://github.com/user-attachments/assets/f645d3f2-03d0-49b1-a6b2-e4c7ac7cf279" />
 <img width="220" height="505" alt="image" src="https://github.com/user-attachments/assets/22c7a661-a1ea-474a-b9bb-138f80f6938d" />
 <img width="220" height="505" alt="image" src="https://github.com/user-attachments/assets/661c456b-2d2f-4759-ae62-36de15ebc9d3" />
 
